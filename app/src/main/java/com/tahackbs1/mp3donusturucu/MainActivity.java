@@ -4,7 +4,7 @@ import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
 import android.widget.*;
-import com.arthenica.ffmpegkit.*;
+import com.antonkarpenko.ffmpegkit.*;
 import java.io.*;
 
 public class MainActivity extends Activity {
